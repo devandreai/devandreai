@@ -51,7 +51,7 @@
     <img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="130" alt="AWS Certified Cloud Practitioner" title="AWS Certified Cloud Practitioner"/>
   </a>
   <br/><br/>
-  <a href="https://www.credly.com/users/devandrets/badges" target="_blank">
+  <a href="https://www.credly.com/users/devandreai" target="_blank">
     <img src="https://img.shields.io/badge/Credly-Verificar_Credenciais-7B2CBF?style=for-the-badge&logo=credly&logoColor=white" alt="Verificar no Credly"/>
   </a>
 </div>
